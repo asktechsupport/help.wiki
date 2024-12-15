@@ -1,3 +1,8 @@
+**Please note**
+> [!IMPORTANT]
+> This is a public wiki.
+---
+
 > [!NOTE]
 > Useful information that users should know, even when skimming content.
 
